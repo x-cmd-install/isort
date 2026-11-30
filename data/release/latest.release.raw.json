@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10541,
       "digest": "sha256:23a4e23b1906367133054ccaf20a3a275749e0535c7052efa5db5d238a65907e",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/9.0.2.tar.gz.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 757184,
       "digest": "sha256:8e244aac913e9ce996dcbc749ad88d8fabfd0847a5ba0d80e6352b1f32ba29a3",
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/9.0.2.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11054,
       "digest": "sha256:3cbdc9709771b774121c4ef97a96296cbcacf9fb0a4a17287e246b8a32120c17",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.sigstore.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 11058,
       "digest": "sha256:cc862df51c47fd6f9ec299edef2703dc711d4900e0fa9f9a23bafa5f82c3538e",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.sigstore.json"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 11007,
       "digest": "sha256:9cd7d0809d1babec74e118cf7beef9ee9ebaad8020ea8aad5c375c6a70bb25a7",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp313-cp313-pyemscripten_2025_0_wasm32.whl.sigstore.json"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 11054,
       "digest": "sha256:1de87f901c21154ae01bde8eeaebe8d5f93ca34c18aac26d3d4ef8a6e0b6e527",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.sigstore.json"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 11101,
       "digest": "sha256:e620721cfecfbc04a488c4c519070a5e70baeef52bcad99482c79028d00cd054",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.sigstore.json"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 1874501,
       "digest": "sha256:a36f30b6b85d9726f79c7623d35f3e966d5d7d9d0a005af91ba19988fccd038b",
-      "download_count": 81,
+      "download_count": 82,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
