@@ -14,13 +14,13 @@ x install isort
 
 ## Code insight
 
-Total: **28,381** lines of code across **119** files in the top 5 languages.
+Total: **28,417** lines of code across **119** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 27,959 | 665 | 3,234 | 106 |
+| Python | 27,999 | 668 | 3,241 | 106 |
 | Toml | 227 | 10 | 24 | 4 |
-| ReStructuredText | 101 | 0 | 36 | 3 |
+| ReStructuredText | 97 | 0 | 36 | 3 |
 | Ini | 55 | 8 | 10 | 1 |
 | Sh | 21 | 6 | 7 | 5 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `10.0.0b3` (2026-09-28)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-02
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 6,968 · **Forks**: 892 · **Open issues**: 1,401 · **Contributors**: 369
+- **Stars**: 6,968 · **Forks**: 893 · **Open issues**: 1,402 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 1147 · **Open PRs**: 46 · **Closed issues**: 1329 · **Open issues**: 72 · **Commits**: 4917
+- **Releases**: 129 · **Merged PRs**: 1150 · **Open PRs**: 43 · **Closed issues**: 1331 · **Open issues**: 71 · **Commits**: 4921
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 3 | 32 | 1 | 11 | 8 |
-| last60d | 2026-10-02 | 3 | 42 | 41 | 10 | 14 | 72 |
-| 90d | 2026-09-02 | 4 | 69 | 43 | 17 | 19 | 136 |
-| last180d | 2026-06-04 | 11 | 125 | 46 | 28 | 20 | 229 |
-| 360d | 2025-12-06 | 16 | 189 | 46 | 41 | 21 | 349 |
-| last720d | 2024-12-11 | 20 | 258 | 46 | 87 | 22 | 727 |
+| 30d | 2026-11-02 | 1 | 6 | 31 | 1 | 12 | 12 |
+| last60d | 2026-10-03 | 3 | 44 | 38 | 10 | 15 | 76 |
+| 90d | 2026-09-03 | 4 | 72 | 40 | 16 | 20 | 140 |
+| last180d | 2026-06-05 | 11 | 128 | 43 | 27 | 21 | 233 |
+| 360d | 2025-12-07 | 16 | 192 | 43 | 41 | 22 | 353 |
+| last720d | 2024-12-12 | 20 | 260 | 43 | 86 | 23 | 731 |
 
 ## Release assets
 
@@ -157,4 +157,4 @@ Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:30:15Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:53:03Z._
