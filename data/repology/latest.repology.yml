@@ -1,33 +1,40 @@
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: nix_stable_24_11
+  srcname: isort
+  visiblename: isort
+  version: 5.13.2
+  origversion: null
+  status: outdated
+  summary: Python utility / library to sort Python imports
+  maintainers:
+    - couchemar@yandex.ru
+  licenses:
+    - MIT
+- repo: apertis_v2026
+  subrepo: v2026/development
   srcname: isort
   binnames:
     - isort
     - python3-isort
   visiblename: isort
-  version: 5.6.4
-  origversion: 5.6.4-1
+  version: 6.0.1
+  origversion: 6.0.1-1+apertis0
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
-    - mithrandi@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
+    - cjwatson@debian.org
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
   srcname: isort
   binnames:
     - isort
     - python3-isort
   visiblename: isort
-  version: 9.0.2
-  origversion: 9.0.2-1
-  status: newest
+  version: 6.0.1
+  origversion: 6.0.1-1+apertis0
+  status: outdated
   maintainers:
     - team+python@tracker.debian.org
     - cjwatson@debian.org
-  categories:
-    - misc
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: isort
@@ -67,32 +74,6 @@
   maintainers:
     - team+python@tracker.debian.org
     - mithrandi@debian.org
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: isort
-  binnames:
-    - isort
-    - python3-isort
-  visiblename: isort
-  version: 6.0.1
-  origversion: 6.0.1-1+apertis0
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - cjwatson@debian.org
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: isort
-  binnames:
-    - isort
-    - python3-isort
-  visiblename: isort
-  version: 6.0.1
-  origversion: 6.0.1-1+apertis0
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - cjwatson@debian.org
 - repo: debian_11
   subrepo: bullseye/main
   srcname: isort
@@ -198,6 +179,36 @@
     - mithrandi@debian.org
   categories:
     - python
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: isort
+  binnames:
+    - isort
+    - python3-isort
+  visiblename: isort
+  version: 5.6.4
+  origversion: 5.6.4-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - mithrandi@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: isort
+  binnames:
+    - isort
+    - python3-isort
+  visiblename: isort
+  version: 9.0.2
+  origversion: 9.0.2-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - cjwatson@debian.org
+  categories:
+    - misc
 - repo: homebrew
   srcname: isort
   visiblename: isort
@@ -238,17 +249,6 @@
     - couchemar@yandex.ru
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: isort
-  visiblename: isort
-  version: 5.13.2
-  origversion: null
-  status: outdated
-  summary: Python utility / library to sort Python imports
-  maintainers:
-    - couchemar@yandex.ru
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: isort
   visiblename: isort
@@ -275,6 +275,17 @@
   srcname: isort
   visiblename: isort
   version: 7.0.0
+  origversion: null
+  status: outdated
+  summary: Python utility / library to sort Python imports
+  maintainers:
+    - couchemar@yandex.ru
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: isort
+  visiblename: isort
+  version: 8.0.1
   origversion: null
   status: outdated
   summary: Python utility / library to sort Python imports
@@ -309,7 +320,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: isort
   binnames:
     - isort
@@ -324,7 +335,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: isort
   binnames:
     - isort
