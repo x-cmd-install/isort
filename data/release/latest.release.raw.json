@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 11054,
       "digest": "sha256:4ba4385ced2d4d3397b64765f2ba0550333e6a67ef862ce9fd98be10e62d5628",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp310-cp310-win_amd64.whl.sigstore.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1057035,
       "digest": "sha256:e4a54aed1bb731d7cf80ef5dfbae5b960f777cea70523b751ee6049bcb604371",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp311-cp311-macosx_11_0_arm64.whl"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1593851,
       "digest": "sha256:b34a165cd4e25726930ed2eed8cf2fe46fb1a5ebacd9b28eaf566b343a6457ca",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 1669955,
       "digest": "sha256:3fe693c1e56781de387a6c206306e9e5e560cfeb4acdfd85f0c46122afd48792",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp312-cp312-musllinux_1_2_x86_64.whl"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 1038192,
       "digest": "sha256:f65ff614632ddc3306c40f619717b3b3ca69938ffee21d97110056d52472c79a",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp313-cp313-macosx_11_0_arm64.whl"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 1874501,
       "digest": "sha256:a36f30b6b85d9726f79c7623d35f3e966d5d7d9d0a005af91ba19988fccd038b",
-      "download_count": 90,
+      "download_count": 91,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 105052,
       "digest": "sha256:6c29deeb39698a8717823b7f75b2ac58c5e8ab8dcf6cf31205a72a6617fb454e",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2-py3-none-any.whl"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 685196,
       "digest": "sha256:d2298980ce44350f11d9d24c8150eaef1883431ec203dddbb4e9b5c3ceb54c70",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:38Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 11007,
       "digest": "sha256:856673847934aa068641a33be50643ff50886e065b3520d149bc0d5e88f4736a",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-09-28T19:20:37Z",
       "updated_at": "2026-09-28T19:20:37Z",
       "browser_download_url": "https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz.sigstore.json"
