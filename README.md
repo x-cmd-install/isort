@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,966 · **Forks**: 840 · **Open issues**: 1,411 · **Contributors**: 372
+- **Stars**: 6,966 · **Forks**: 840 · **Open issues**: 1,411 · **Contributors**: 373
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 1156 · **Open PRs**: 55 · **Closed issues**: 1335 · **Open issues**: 76 · **Commits**: 4933
+- **Releases**: 129 · **Merged PRs**: 1157 · **Open PRs**: 55 · **Closed issues**: 1335 · **Open issues**: 76 · **Commits**: 4933
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 6 | 45 | 3 | 19 | 8 |
-| last60d | 2026-10-15 | 3 | 40 | 52 | 11 | 21 | 66 |
-| 90d | 2026-09-15 | 4 | 74 | 53 | 17 | 27 | 147 |
-| last180d | 2026-06-17 | 11 | 131 | 55 | 29 | 28 | 240 |
-| 360d | 2025-12-19 | 16 | 198 | 55 | 43 | 29 | 364 |
-| last720d | 2024-12-24 | 20 | 266 | 55 | 85 | 30 | 743 |
+| 30d | 2026-11-15 | 1 | 5 | 44 | 2 | 19 | 8 |
+| last60d | 2026-10-16 | 3 | 40 | 51 | 11 | 21 | 66 |
+| 90d | 2026-09-16 | 4 | 74 | 53 | 17 | 27 | 147 |
+| last180d | 2026-06-18 | 11 | 131 | 55 | 29 | 28 | 241 |
+| 360d | 2025-12-20 | 16 | 198 | 55 | 43 | 29 | 365 |
+| last720d | 2024-12-25 | 20 | 266 | 55 | 85 | 30 | 743 |
 
 ## Release assets
 
@@ -157,4 +157,4 @@ Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:21:36Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:25:22Z._
