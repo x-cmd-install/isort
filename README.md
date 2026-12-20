@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,966 · **Forks**: 846 · **Open issues**: 1,417 · **Contributors**: 383
+- **Stars**: 6,964 · **Forks**: 849 · **Open issues**: 1,418 · **Contributors**: 383
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 1173 · **Open PRs**: 36 · **Closed issues**: 1347 · **Open issues**: 70 · **Commits**: 4956
+- **Releases**: 130 · **Merged PRs**: 1173 · **Open PRs**: 39 · **Closed issues**: 1347 · **Open issues**: 71 · **Commits**: 4956
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 16 | 28 | 8 | 18 | 30 |
-| last60d | 2026-10-20 | 3 | 50 | 34 | 17 | 21 | 89 |
-| 90d | 2026-09-20 | 5 | 89 | 34 | 26 | 24 | 170 |
-| last180d | 2026-06-22 | 12 | 147 | 36 | 38 | 24 | 264 |
-| 360d | 2025-12-24 | 17 | 215 | 36 | 53 | 25 | 388 |
-| last720d | 2024-12-29 | 21 | 283 | 36 | 95 | 26 | 763 |
+| 30d | 2026-11-20 | 1 | 15 | 31 | 8 | 19 | 30 |
+| last60d | 2026-10-21 | 3 | 48 | 37 | 17 | 22 | 89 |
+| 90d | 2026-09-21 | 5 | 89 | 37 | 26 | 25 | 170 |
+| last180d | 2026-06-23 | 12 | 147 | 39 | 38 | 25 | 264 |
+| 360d | 2025-12-25 | 17 | 215 | 39 | 53 | 26 | 388 |
+| last720d | 2024-12-30 | 21 | 283 | 39 | 95 | 27 | 763 |
 
 ## Release assets
 
@@ -148,20 +148,6 @@ Lowest-scoring checks:
 | [isort-9.0.2.tar.gz](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz) | 669.1 KiB | `native/unknown` |
 | [isort-9.0.2.tar.gz.sigstore.json](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz.sigstore.json) | 10.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **43** distros on [repology.org](https://repology.org/project/isort). **7** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `9.0.2` | ✅ latest |
-| Debian 14 | `9.0.2` | ✅ latest |
-| Debian 13 | `6.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.0.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.6.4` | ⚠️ outdated |
-| Homebrew | `9.0.2` | ✅ latest |
-| Nix unstable | `8.0.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `isort` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -171,4 +157,4 @@ Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:00:26Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:50:46Z._
