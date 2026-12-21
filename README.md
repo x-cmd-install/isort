@@ -14,11 +14,11 @@ x install isort
 
 ## Code insight
 
-Total: **29,156** lines of code across **119** files in the top 5 languages.
+Total: **29,193** lines of code across **119** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 28,739 | 680 | 3,345 | 106 |
+| Python | 28,776 | 680 | 3,350 | 106 |
 | Toml | 225 | 10 | 24 | 4 |
 | ReStructuredText | 98 | 0 | 36 | 3 |
 | Ini | 55 | 8 | 10 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `10.0.0b4` (2026-09-28)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-20
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 6,964 · **Forks**: 849 · **Open issues**: 1,418 · **Contributors**: 383
+- **Stars**: 6,965 · **Forks**: 851 · **Open issues**: 1,419 · **Contributors**: 384
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 1173 · **Open PRs**: 39 · **Closed issues**: 1347 · **Open issues**: 71 · **Commits**: 4956
+- **Releases**: 130 · **Merged PRs**: 1174 · **Open PRs**: 41 · **Closed issues**: 1347 · **Open issues**: 72 · **Commits**: 4957
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 15 | 31 | 8 | 19 | 30 |
-| last60d | 2026-10-21 | 3 | 48 | 37 | 17 | 22 | 89 |
-| 90d | 2026-09-21 | 5 | 89 | 37 | 26 | 25 | 170 |
-| last180d | 2026-06-23 | 12 | 147 | 39 | 38 | 25 | 264 |
-| 360d | 2025-12-25 | 17 | 215 | 39 | 53 | 26 | 388 |
-| last720d | 2024-12-30 | 21 | 283 | 39 | 95 | 27 | 763 |
+| 30d | 2026-11-21 | 1 | 16 | 33 | 8 | 20 | 25 |
+| last60d | 2026-10-22 | 3 | 46 | 39 | 16 | 23 | 69 |
+| 90d | 2026-09-22 | 5 | 85 | 39 | 25 | 26 | 135 |
+| last180d | 2026-06-24 | 12 | 148 | 41 | 38 | 26 | 262 |
+| 360d | 2025-12-26 | 17 | 216 | 41 | 53 | 27 | 389 |
+| last720d | 2024-12-31 | 21 | 284 | 41 | 95 | 28 | 764 |
 
 ## Release assets
 
@@ -157,4 +157,4 @@ Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:50:46Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:25:29Z._
