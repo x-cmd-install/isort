@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `10.0.0b4` (2026-09-28)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-28
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 6,966 · **Forks**: 799 · **Open issues**: 1,429 · **Contributors**: 385
+- **Stars**: 6,968 · **Forks**: 801 · **Open issues**: 1,429 · **Contributors**: 385
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 1178 · **Open PRs**: 71 · **Closed issues**: 1348 · **Open issues**: 81 · **Commits**: 4966
+- **Releases**: 130 · **Merged PRs**: 1179 · **Open PRs**: 72 · **Closed issues**: 1348 · **Open issues**: 81 · **Commits**: 4967
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 16 | 59 | 7 | 26 | 21 |
-| last60d | 2026-10-29 | 3 | 32 | 68 | 11 | 30 | 53 |
-| 90d | 2026-09-29 | 4 | 74 | 69 | 20 | 34 | 127 |
-| last180d | 2026-07-01 | 12 | 148 | 71 | 37 | 35 | 263 |
-| 360d | 2026-01-02 | 17 | 220 | 71 | 54 | 36 | 398 |
-| last720d | 2025-01-07 | 21 | 288 | 71 | 96 | 37 | 773 |
+| 30d | 2026-11-29 | 1 | 17 | 59 | 7 | 25 | 22 |
+| last60d | 2026-10-30 | 3 | 33 | 69 | 11 | 30 | 54 |
+| 90d | 2026-09-30 | 4 | 75 | 70 | 20 | 33 | 128 |
+| last180d | 2026-07-02 | 12 | 149 | 72 | 37 | 35 | 264 |
+| 360d | 2026-01-03 | 17 | 221 | 72 | 54 | 36 | 399 |
+| last720d | 2025-01-08 | 21 | 289 | 72 | 96 | 37 | 773 |
 
 ## Release assets
 
@@ -157,4 +157,4 @@ Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:09:32Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:49Z._
