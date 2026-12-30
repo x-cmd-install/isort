@@ -48,22 +48,22 @@ x install isort
 
 ## 流行度
 
-- **Star**: 6,968 · **Fork**: 801 · **开放 issue**: 1,429 · **贡献者**: 385
+- **Star**: 6,968 · **Fork**: 803 · **开放 issue**: 1,431 · **贡献者**: 385
 
 ## 累计统计
 
-- **发布数**: 130 · **已合并 PR**: 1179 · **开放 PR**: 72 · **已关闭 issue**: 1348 · **开放 issue**: 81 · **提交数**: 4967
+- **发布数**: 130 · **已合并 PR**: 1179 · **开放 PR**: 77 · **已关闭 issue**: 1348 · **开放 issue**: 83 · **提交数**: 4967
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 17 | 59 | 7 | 25 | 22 |
-| last60d | 2026-10-30 | 3 | 33 | 69 | 11 | 30 | 54 |
-| 90d | 2026-09-30 | 4 | 75 | 70 | 20 | 33 | 128 |
-| last180d | 2026-07-02 | 12 | 149 | 72 | 37 | 35 | 264 |
-| 360d | 2026-01-03 | 17 | 221 | 72 | 54 | 36 | 399 |
-| last720d | 2025-01-08 | 21 | 289 | 72 | 96 | 37 | 773 |
+| 30d | 2026-11-30 | 1 | 16 | 62 | 7 | 24 | 22 |
+| last60d | 2026-10-31 | 3 | 33 | 74 | 10 | 32 | 54 |
+| 90d | 2026-10-01 | 4 | 71 | 75 | 19 | 35 | 128 |
+| last180d | 2026-07-03 | 12 | 147 | 77 | 37 | 37 | 264 |
+| 360d | 2026-01-04 | 17 | 221 | 77 | 54 | 38 | 399 |
+| last720d | 2025-01-09 | 21 | 282 | 77 | 96 | 39 | 773 |
 
 ## Release 资产
 
@@ -148,6 +148,20 @@ x install isort
 | [isort-9.0.2.tar.gz](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz) | 669.1 KiB | `native/unknown` |
 | [isort-9.0.2.tar.gz.sigstore.json](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz.sigstore.json) | 10.7 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/isort) 上共有 **43** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**34** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `9.0.2` | ✅ latest |
+| Debian 14 | `9.0.2` | ✅ latest |
+| Debian 13 | `6.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `7.0.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `5.6.4` | ⚠️ outdated |
+| Homebrew | `9.0.2` | ✅ latest |
+| Nix unstable | `9.0.2` | ✅ latest |
+
 ## 改进这些数据
 
 isort 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `isort` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -157,4 +171,4 @@ isort 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:07:50Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:07:08Z._
