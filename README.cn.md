@@ -14,11 +14,11 @@ x install isort
 
 ## 代码洞察
 
-合计: **29,333** 行代码（覆盖前 5 种语言、共 **119** 个文件）。
+合计: **29,452** 行代码（覆盖前 5 种语言、共 **119** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 28,916 | 681 | 3,376 | 106 |
+| Python | 29,035 | 685 | 3,393 | 106 |
 | Toml | 225 | 10 | 24 | 4 |
 | ReStructuredText | 98 | 0 | 36 | 3 |
 | Ini | 55 | 8 | 10 | 1 |
@@ -26,7 +26,7 @@ x install isort
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.8 / 10**
+总评分: **5.7 / 10**
 
 评分最低的几项:
 
@@ -43,27 +43,27 @@ x install isort
 ## 发布
 
 - **最新版本**: `10.0.0b4` (2026-09-28)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 78 个
 
 ## 流行度
 
-- **Star**: 6,968 · **Fork**: 803 · **开放 issue**: 1,431 · **贡献者**: 385
+- **Star**: 6,968 · **Fork**: 804 · **开放 issue**: 1,433 · **贡献者**: 388
 
 ## 累计统计
 
-- **发布数**: 130 · **已合并 PR**: 1179 · **开放 PR**: 77 · **已关闭 issue**: 1348 · **开放 issue**: 83 · **提交数**: 4967
+- **发布数**: 130 · **已合并 PR**: 1184 · **开放 PR**: 73 · **已关闭 issue**: 1353 · **开放 issue**: 80 · **提交数**: 4976
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 16 | 62 | 7 | 24 | 22 |
-| last60d | 2026-10-31 | 3 | 33 | 74 | 10 | 32 | 54 |
-| 90d | 2026-10-01 | 4 | 71 | 75 | 19 | 35 | 128 |
-| last180d | 2026-07-03 | 12 | 147 | 77 | 37 | 37 | 264 |
-| 360d | 2026-01-04 | 17 | 221 | 77 | 54 | 38 | 399 |
-| last720d | 2025-01-09 | 21 | 282 | 77 | 96 | 39 | 773 |
+| 30d | 2026-12-01 | 1 | 17 | 60 | 8 | 22 | 28 |
+| last60d | 2026-11-01 | 2 | 34 | 70 | 12 | 30 | 63 |
+| 90d | 2026-10-02 | 4 | 76 | 71 | 21 | 33 | 137 |
+| last180d | 2026-07-04 | 12 | 152 | 73 | 39 | 35 | 273 |
+| 360d | 2026-01-05 | 17 | 226 | 73 | 56 | 36 | 408 |
+| last720d | 2025-01-10 | 21 | 286 | 73 | 98 | 37 | 755 |
 
 ## Release 资产
 
@@ -148,20 +148,6 @@ x install isort
 | [isort-9.0.2.tar.gz](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz) | 669.1 KiB | `native/unknown` |
 | [isort-9.0.2.tar.gz.sigstore.json](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz.sigstore.json) | 10.7 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/isort) 上共有 **43** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**34** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `9.0.2` | ✅ latest |
-| Debian 14 | `9.0.2` | ✅ latest |
-| Debian 13 | `6.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.0.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.6.4` | ⚠️ outdated |
-| Homebrew | `9.0.2` | ✅ latest |
-| Nix unstable | `9.0.2` | ✅ latest |
-
 ## 改进这些数据
 
 isort 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `isort` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -171,4 +157,4 @@ isort 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:07:08Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:06:51Z._

@@ -14,11 +14,11 @@ x install isort
 
 ## Code insight
 
-Total: **29,333** lines of code across **119** files in the top 5 languages.
+Total: **29,452** lines of code across **119** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 28,916 | 681 | 3,376 | 106 |
+| Python | 29,035 | 685 | 3,393 | 106 |
 | Toml | 225 | 10 | 24 | 4 |
 | ReStructuredText | 98 | 0 | 36 | 3 |
 | Ini | 55 | 8 | 10 | 1 |
@@ -26,7 +26,7 @@ Total: **29,333** lines of code across **119** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.8 / 10**
+Overall score: **5.7 / 10**
 
 Lowest-scoring checks:
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `10.0.0b4` (2026-09-28)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 6,968 · **Forks**: 803 · **Open issues**: 1,431 · **Contributors**: 385
+- **Stars**: 6,968 · **Forks**: 804 · **Open issues**: 1,433 · **Contributors**: 388
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 1179 · **Open PRs**: 77 · **Closed issues**: 1348 · **Open issues**: 83 · **Commits**: 4967
+- **Releases**: 130 · **Merged PRs**: 1184 · **Open PRs**: 73 · **Closed issues**: 1353 · **Open issues**: 80 · **Commits**: 4976
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 16 | 62 | 7 | 24 | 22 |
-| last60d | 2026-10-31 | 3 | 33 | 74 | 10 | 32 | 54 |
-| 90d | 2026-10-01 | 4 | 71 | 75 | 19 | 35 | 128 |
-| last180d | 2026-07-03 | 12 | 147 | 77 | 37 | 37 | 264 |
-| 360d | 2026-01-04 | 17 | 221 | 77 | 54 | 38 | 399 |
-| last720d | 2025-01-09 | 21 | 282 | 77 | 96 | 39 | 773 |
+| 30d | 2026-12-01 | 1 | 17 | 60 | 8 | 22 | 28 |
+| last60d | 2026-11-01 | 2 | 34 | 70 | 12 | 30 | 63 |
+| 90d | 2026-10-02 | 4 | 76 | 71 | 21 | 33 | 137 |
+| last180d | 2026-07-04 | 12 | 152 | 73 | 39 | 35 | 273 |
+| 360d | 2026-01-05 | 17 | 226 | 73 | 56 | 36 | 408 |
+| last720d | 2025-01-10 | 21 | 286 | 73 | 98 | 37 | 755 |
 
 ## Release assets
 
@@ -148,20 +148,6 @@ Lowest-scoring checks:
 | [isort-9.0.2.tar.gz](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz) | 669.1 KiB | `native/unknown` |
 | [isort-9.0.2.tar.gz.sigstore.json](https://github.com/PyCQA/isort/releases/download/9.0.2/isort-9.0.2.tar.gz.sigstore.json) | 10.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **43** distros on [repology.org](https://repology.org/project/isort). **8** are ✅ on the latest upstream release, **34** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `9.0.2` | ✅ latest |
-| Debian 14 | `9.0.2` | ✅ latest |
-| Debian 13 | `6.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.0.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.6.4` | ⚠️ outdated |
-| Homebrew | `9.0.2` | ✅ latest |
-| Nix unstable | `9.0.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `isort` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -171,4 +157,4 @@ Install metadata for isort lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:07:07Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:06:50Z._
